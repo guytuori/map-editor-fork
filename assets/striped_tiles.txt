@@ -1,0 +1,16 @@
+# Tiles with a line painted along an edge, so their opposite edges don't match.
+#
+# Without this, a thin stray line can show on the far side of the tile in the game. The exporter doesn't join these tiles
+# across those edges, and doesn't let the texture wrap round there.
+#
+# One texture per line: its file name, then which edges don't match: left-right, top-bottom, or both.
+# In Unity, the texture needs to match: Wrap Mode "Per-axis", U = Clamp for left-right, V = Clamp for top-bottom.
+
+asphault_parking_lot.png          left-right
+asphault_parking_lot_corner.png   left-right  top-bottom
+lockers.png                       left-right
+track_bar.png                     top-bottom
+track_bar_angle.png               left-right  top-bottom
+track_line.png                    top-bottom
+track_line_angle.png              left-right  top-bottom
+turf_yard_line.png                top-bottom
