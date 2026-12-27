@@ -14,3 +14,8 @@ track_bar_angle.png               left-right  top-bottom
 track_line.png                    top-bottom
 track_line_angle.png              left-right  top-bottom
 turf_yard_line.png                top-bottom
+red_sand_packed_dirt.png                top-bottom
+red_sand_packed_dirt_inner_corner.png   left-right  top-bottom
+red_sand_packed_dirt_outer_corner.png   left-right  top-bottom
+tracks_turn.png                   left-right  top-bottom
+tracks_wood_turn.png              left-right  top-bottom
