@@ -4,7 +4,8 @@
 # across those edges, and doesn't let the texture wrap round there.
 #
 # One texture per line: its file name, then which edges don't match: left-right, top-bottom, or both.
-# In Unity, the texture needs to match: Wrap Mode "Per-axis", U = Clamp for left-right, V = Clamp for top-bottom.
+# Add the line before exporting the map. Unity reads this list too, and sets the wrap modes when a tile texture or map is
+# imported. After editing the list, run Friendslop > Maps > Update Tile Texture Edges.
 
 asphault_parking_lot.png          left-right
 asphault_parking_lot_corner.png   left-right  top-bottom
@@ -19,3 +20,7 @@ red_sand_packed_dirt_inner_corner.png   left-right  top-bottom
 red_sand_packed_dirt_outer_corner.png   left-right  top-bottom
 tracks_turn.png                   left-right  top-bottom
 tracks_wood_turn.png              left-right  top-bottom
+tracks_end.png                    top-bottom
+tracks_wood_end.png               top-bottom
+tracks_t_intersection.png         top-bottom
+tracks_wood_t_intersection.png    top-bottom
